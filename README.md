@@ -1,0 +1,2 @@
+# NeuroTrack---Fall-Detection-Simulator
+I built an STM32 &amp; FreeRTOS fall detection simulator. It uses prioritized tasks for real-time sensor scanning, algorithm processing, &amp; alerting. The system calculates acceleration vectors to detect impacts &amp; post-fall immobility, using lightweight FreeRTOS task notifications for fast signaling. Developed in C via STM32CubeIDE using I2C &amp; UART.
